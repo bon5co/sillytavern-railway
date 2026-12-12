@@ -2,9 +2,9 @@
 # the default admin account cannot be claimed by the first stranger to open the
 # public URL.
 #
-# Pinned by digest (SillyTavern 1.18.0) so a redeploy is never a surprise
+# Pinned by digest (SillyTavern 1.19.1) so a redeploy is never a surprise
 # upstream upgrade — the frontend recompiles from this exact build every boot.
-FROM ghcr.io/null2264/st-railway@sha256:e2aaefd1581f2555f87458204a0b43871a03f66d14fde6c885c59924977f6111
+FROM ghcr.io/null2264/st-railway@sha256:e31f883d7495911f12b51b3f95ca757e75890f177dd0e738afb3b05001386afb
 
 # Runs as root in the upstream image; Railway mounts the volume uid 0, so there
 # is no volume-ownership repair to do here.

@@ -7,7 +7,7 @@
 A hardened Railway wrapper for [SillyTavern](https://github.com/SillyTavern/SillyTavern) — the
 open-source AI chat / roleplay frontend — built on the upstream Railway image
 [`ghcr.io/null2264/st-railway`](https://github.com/null2264/st-railway) and pinned to
-**SillyTavern 1.18.0**.
+**SillyTavern 1.19.1**.
 
 ## Why this wrapper exists
 
@@ -43,5 +43,5 @@ Volume: mount at `/home/node/app/persist` (character cards, chats, lorebooks, se
 
 ## Image
 
-`ghcr.io/bon5co/sillytavern-railway:1.18.0` (also `:latest`), built from `Dockerfile` by GitHub
+`ghcr.io/bon5co/sillytavern-railway:1.19.1` (also `:latest`), built from `Dockerfile` by GitHub
 Actions on every push to `main`.
